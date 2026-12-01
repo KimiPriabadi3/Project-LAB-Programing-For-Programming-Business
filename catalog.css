@@ -39,17 +39,16 @@
 }
 
 .product-card {
+    display: block;
     width: 220px;
     border: 1px solid #ddd;
     border-radius: 8px;
     padding: 15px;
     text-align: center;
-}
-
-.product-card a {
     text-decoration: none;
     color: black;
 }
+
 
 .product-card img {
     width: 100%;
@@ -80,5 +79,11 @@
 }
 
 #kosong {
+    margin-bottom: 20px;
+}
+
+#total-hasil {
+    color: gray;
+    font-size: 14px;
     margin-bottom: 20px;
 }
