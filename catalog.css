@@ -9,14 +9,21 @@
 #filter-form {
     display: flex;
     gap: 10px;
-    margin-bottom: 25px;
+    margin-bottom: 15px;
 }
 
 #filter-form input,
 #filter-form select {
     padding: 8px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--biru-garis);
     border-radius: 5px;
+    background-color: white;
+}
+
+#filter-form input:focus,
+#filter-form select:focus {
+    outline: none;
+    border-color: var(--pink);
 }
 
 #filter-form input {
@@ -25,11 +32,26 @@
 
 #filter-form button {
     padding: 8px 20px;
-    background-color: rgb(122, 26, 15);
+    background-color: var(--pink-tua);
     color: white;
     border: none;
     border-radius: 5px;
     cursor: pointer;
+}
+
+#filter-form button:hover {
+    background-color: var(--pink-terang);
+    color: var(--hitam);
+}
+
+#total-hasil {
+    color: var(--abu);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+#kosong {
+    margin-bottom: 20px;
 }
 
 #product-list {
@@ -41,14 +63,18 @@
 .product-card {
     display: block;
     width: 220px;
-    border: 1px solid #ddd;
+    background-color: white;
+    border: 2px solid var(--biru-garis);
     border-radius: 8px;
     padding: 15px;
     text-align: center;
     text-decoration: none;
-    color: black;
+    color: var(--hitam);
 }
 
+.product-card:hover {
+    border-color: var(--pink);
+}
 
 .product-card img {
     width: 100%;
@@ -57,8 +83,10 @@
 }
 
 .product-card .brand {
-    color: gray;
-    font-size: 13px;
+    color: var(--abu);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
     margin-top: 10px;
 }
 
@@ -68,22 +96,12 @@
 }
 
 .product-card .price {
-    color: rgb(122, 26, 15);
+    color: var(--pink-tua);
     font-weight: bold;
 }
 
 .product-card .habis {
-    color: red;
+    color: var(--merah);
     font-size: 13px;
     margin-top: 5px;
-}
-
-#kosong {
-    margin-bottom: 20px;
-}
-
-#total-hasil {
-    color: gray;
-    font-size: 14px;
-    margin-bottom: 20px;
 }

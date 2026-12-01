@@ -1,12 +1,12 @@
 <?php
-// kalau belum login berarti guest
+
 if (isset($_SESSION['userRole'])) {
     $role = $_SESSION['userRole'];
 } else {
     $role = "guest";
 }
 
-// $halaman diisi di tiap halaman, dipakai buat garis bawah menu yang aktif
+
 if (!isset($halaman)) {
     $halaman = "";
 }

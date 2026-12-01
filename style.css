@@ -1,3 +1,15 @@
+:root{
+    --biru-es: #B4E4FC;
+    --biru-garis: #6C9CCC;
+    --pink: #E43C9C;
+    --pink-tua: #CC2484;
+    --pink-terang: #FC6CB4;
+    --pink-pucat: #FFEAF4;
+    --hitam: #0C0C0C;
+    --abu: #545454;
+    --merah: #C0392B;
+}
+
 *{
     box-sizing: border-box;
     margin: 0;
@@ -6,7 +18,15 @@
 
 body{
     font-family: Arial, Helvetica, sans-serif;
-    background-color: rgb(250, 250, 250);
+    background-color: var(--pink-pucat);
+    color: var(--hitam);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1, h2, #logo{
+    font-family: Georgia, "Times New Roman", serif;
 }
 
 nav{
@@ -14,26 +34,30 @@ nav{
     justify-content: space-between;
     align-items: center;
     padding: 20px 60px;
-    background-color: white;
-    box-shadow: 0 1px 3px rgb(200, 200, 200);
+    background-color: var(--biru-es);
+    border-bottom: 3px solid var(--biru-garis);
 }
 
 #logo{
     font-size: 28px;
     font-weight: bold;
     text-decoration: none;
-    color: rgb(122, 26, 15);
+    color: var(--hitam);
 }
 
 #nav-links a{
     text-decoration: none;
     font-size: 16px;
-    color: rgb(50, 50, 50);
+    color: var(--hitam);
     padding: 8px 14px;
 }
 
+#nav-links a:hover{
+    color: var(--pink-tua);
+}
+
 #nav-links a.active{
-    border-bottom: 2px solid rgb(122, 26, 15);
+    border-bottom: 3px solid var(--pink);
 }
 
 #nav-right{
@@ -45,22 +69,31 @@ nav{
 #nav-right a{
     text-decoration: none;
     font-size: 16px;
-    color: rgb(122, 26, 15);
+    color: var(--hitam);
+}
+
+#nav-right a:hover{
+    color: var(--pink-tua);
 }
 
 #nav-right span{
     font-size: 14px;
-    color: rgb(50, 50, 50);
+    color: var(--abu);
 }
 
 #nav-right #btn-register{
-    background-color: rgb(122, 26, 15);
+    background-color: var(--pink-tua);
     color: white;
     padding: 10px 18px;
 }
 
+#nav-right #btn-register:hover{
+    background-color: var(--pink-terang);
+    color: var(--hitam);
+}
+
 #nav-right a.active{
-    border-bottom: 2px solid rgb(122, 26, 15);
+    border-bottom: 3px solid var(--pink);
 }
 
 .remember{
@@ -69,7 +102,7 @@ nav{
     gap: 8px;
     font-size: 14px;
     font-weight: bold;
-    color: rgb(50, 50, 50);
+    color: var(--hitam);
 }
 
 #login-error{
@@ -81,7 +114,9 @@ footer{
     display: flex;
     justify-content: center;
     padding: 15px 30px;
-    background-color: rgb(122, 26, 15);
+    background-color: var(--hitam);
+    border-top: 3px solid var(--pink);
+    margin-top: auto;
 }
 
 footer p{
@@ -99,16 +134,20 @@ footer p{
 
 .form-box{
     width: 100%;
-    max-width: 320px;
+    max-width: 380px;
     display: flex;
     flex-direction: column;
     gap: 16px;
+    padding: 35px;
+    background-color: white;
+    border: 2px solid var(--biru-garis);
+    border-radius: 8px;
 }
 
 .form-box h2{
     font-size: 25px;
     text-align: center;
-    color: rgb(50, 50, 50);
+    color: var(--hitam);
     margin-bottom: 10px;
 }
 
@@ -121,37 +160,48 @@ footer p{
 .form-group label{
     font-size: 14px;
     font-weight: bold;
-    color: rgb(50, 50, 50);
+    color: var(--hitam);
 }
 
 .form-group input{
     height: 38px;
     padding: 0 12px;
-    border: 1px solid rgb(220, 220, 220);
+    border: 1px solid var(--biru-garis);
+    border-radius: 5px;
     font-size: 14px;
+}
+
+.form-group input:focus{
+    outline: none;
+    border-color: var(--pink);
 }
 
 .form-box button{
     height: 38px;
     margin-top: 8px;
-    background-color: rgb(122, 26, 15);
+    background-color: var(--pink-tua);
     color: white;
     border: none;
+    border-radius: 5px;
     font-size: 14px;
     font-weight: bold;
     cursor: pointer;
 }
 
+.form-box button:hover{
+    background-color: var(--pink-terang);
+    color: var(--hitam);
+}
+
 .form-link{
     text-align: center;
     font-size: 14px;
-    color: gray;
+    color: var(--abu);
 }
 
-/* Style untuk pesan error validasi form */
 .error-msg{
     font-size: 12px;
-    color: red;
+    color: var(--merah);
 }
 
 .password-box{
