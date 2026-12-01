@@ -4,7 +4,7 @@ include "config/koneksi.php";
 include "cek_cookie.php";
 $halaman = "login";
 
-// kalau sudah login, langsung ke halaman masing-masing
+
 if (isset($_SESSION['userRole'])) {
     if ($_SESSION['userRole'] == "admin") {
         header("Location: admin_dashboard.php");
@@ -27,7 +27,7 @@ if (isset($_POST['login'])) {
 
     $valid = true;
 
-    // validasi email dan password harus diisi
+    
     if ($email == "") {
         $emailError = "Email harus diisi";
         $valid = false;
@@ -38,23 +38,23 @@ if (isset($_POST['login'])) {
         $valid = false;
     }
 
-    // cek ke database
+    
     if ($valid) {
         $query = mysqli_query($conn, "SELECT * FROM users WHERE userEmail = '$emailSql'");
         $user = mysqli_fetch_assoc($query);
 
         if ($user && password_verify($password, $user['userPassword'])) {
-            // simpan data user di session
+            
             $_SESSION['userID'] = $user['userID'];
             $_SESSION['userName'] = $user['userName'];
             $_SESSION['userRole'] = $user['userRole'];
 
-            // kalau remember me dicentang, simpan userID di cookie selama 7 hari
+            
             if (isset($_POST['remember'])) {
                 setcookie("userID", $user['userID'], time() + (60 * 60 * 24 * 7), "/");
             }
 
-            // admin ke dashboard, member ke home
+            
             if ($user['userRole'] == "admin") {
                 header("Location: admin_dashboard.php");
             } else {

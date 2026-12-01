@@ -4,7 +4,7 @@ include "config/koneksi.php";
 include "cek_cookie.php";
 $halaman = "register";
 
-// kalau sudah login, tidak perlu register lagi
+
 if (isset($_SESSION['userRole'])) {
     header("Location: index.php");
     exit;
@@ -18,13 +18,13 @@ $passwordError = "";
 $confirmError = "";
 
 if (isset($_POST['register'])) {
-    // trim membuang spasi di awal dan akhir
+    
     $username = trim($_POST['username']);
     $email = trim($_POST['email']);
     $password = $_POST['password'];
     $confirm = $_POST['confirm'];
 
-    // dipakai di query, supaya tanda kutip tidak merusak query
+    
     $usernameSql = mysqli_real_escape_string($conn, $username);
     $emailSql = mysqli_real_escape_string($conn, $email);
 
