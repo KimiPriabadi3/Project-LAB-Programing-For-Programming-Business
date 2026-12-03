@@ -70,8 +70,8 @@ INSERT INTO brands (brandID, brandName, brandOrigin) VALUES
 (5,'Versace', 'Italy'),
 (6, 'Calvin Klein', 'USA'),
 (7, 'Dragon Ball', 'Japan'),
-(8, 'Dragon Ball', 'Japan'),
-(9, 'Re:Zero', 'Japan');
+(8, 'Re:Zero', 'Japan'),
+(9, 'Zenless Zone Zero', 'China');
 
 INSERT INTO products (productID, brandID, productName, productDescription, productPrice, productStock, productImage) VALUES
 (1, 1, 'Sauvage EDT 100ml', 'Aroma segar dengan bergamot dan ambroxan, cocok untuk pria', 1850000, 20, 'product1.jpg'),
@@ -85,6 +85,7 @@ INSERT INTO products (productID, brandID, productName, productDescription, produ
 (9, 5, 'Eros EDT 100ml', 'Aroma mint dan apel hijau dengan vanila, kuat dan segar', 1250000, 25, 'product9.jpg'),
 (10, 6, 'CK One EDT 100ml', 'Aroma unisex yang segar dengan jeruk dan teh hijau', 650000, 30, 'product10.jpg'),
 (11, 7, 'Son Goku Perfume', 'Aroma woody yang kuat dan segar, dengan sentuhan cedar dan kayu Gaharu, Terinspirasi dari semangat bertarung Son Goku!', 450000, 20, 'product11.jpg'),
-(12, 8, 'Frieza Perfume', 'Sebuah aroma yang elegan, misterius, dan meninggalkan kesan dominan di setiap langkah Freiza, sentuhan manis amaretto yang memikat namun tajam', 450000, 20, 'product12.jpg'),
-(13, 9, 'Re:Zero Perfume', 'Aroma manis dan floral yang natural dan menenangkan hati, tiap langkah memberi kesan yang dingin dan memikat, seperti Emilia yang berjuang demi menjadi Ratu Lugunica', 450000, 20, 'product13.jpg');
+(12, 7, 'Frieza Perfume', 'Sebuah aroma yang elegan, misterius, dan meninggalkan kesan dominan di setiap langkah Freiza, sentuhan manis amaretto yang memikat namun tajam', 450000, 20, 'product12.jpg'),
+(13, 8, 'Emilia Perfume', 'Aroma manis dan floral yang natural dan menenangkan hati, tiap langkah memberi kesan yang dingin dan memikat, seperti Emilia yang berjuang demi menjadi Ratu Lugunica', 450000, 20, 'product13.jpg'),
+(14, 9, '"La Belle" Vivian Fancy Perfume', 'Terinspirasi dari keanggunan misterius Vivian Banshee dari faksi Mockingbird di Zenless Zone Zero. Parfum ini memadukan ketenangan bunga lavender dengan sentuhan floral yang lembut dan hangat, mencerminkan sosok bangsawan yang tenang namun penuh teka-teki.', 550000, 20, 'product14.jpg');
 
