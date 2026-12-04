@@ -1,0 +1,120 @@
+#detail-section {
+    padding: 30px 40px;
+}
+
+#detail-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 30px;
+    background-color: white;
+    border: 2px solid var(--biru-garis);
+    border-radius: 8px;
+}
+
+#detail-box img {
+    width: 380px;
+    height: 380px;
+    object-fit: contain;
+}
+
+#detail-info {
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#detail-info .brand {
+    color: var(--abu);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#detail-info h1 {
+    font-size: 30px;
+}
+
+#detail-info .price {
+    color: var(--pink-tua);
+    font-size: 26px;
+    font-weight: bold;
+}
+
+#detail-info .stok {
+    color: var(--abu);
+}
+
+#detail-info .habis {
+    color: var(--merah);
+    font-weight: bold;
+}
+
+#detail-info .deskripsi {
+    line-height: 1.6;
+}
+
+#detail-info form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 200px;
+    margin-top: 10px;
+}
+
+#detail-info label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#detail-info input {
+    height: 38px;
+    padding: 0 12px;
+    border: 1px solid var(--biru-garis);
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+#detail-info input:focus {
+    outline: none;
+    border-color: var(--pink);
+}
+
+#detail-info button {
+    height: 38px;
+    background-color: var(--pink-tua);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#detail-info button:hover {
+    background-color: var(--pink-terang);
+    color: var(--hitam);
+}
+
+#detail-info button:disabled {
+    background-color: var(--abu);
+    cursor: not-allowed;
+}
+
+#detail-info .sukses {
+    color: #2E7D32;
+    font-weight: bold;
+}
+
+.kembali {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--abu);
+    text-decoration: none;
+}
+
+.kembali:hover {
+    color: var(--pink-tua);
+}

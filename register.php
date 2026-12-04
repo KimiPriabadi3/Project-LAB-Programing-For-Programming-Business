@@ -30,7 +30,7 @@ if (isset($_POST['register'])) {
 
     $valid = true;
 
-    // validasi username
+    
     if ($username == "") {
         $usernameError = "Username harus diisi";
         $valid = false;
@@ -45,7 +45,7 @@ if (isset($_POST['register'])) {
         }
     }
 
-    // validasi email
+    
     if ($email == "") {
         $emailError = "Email harus diisi";
         $valid = false;
@@ -60,7 +60,7 @@ if (isset($_POST['register'])) {
         }
     }
 
-    // validasi password
+    
     if ($password == "") {
         $passwordError = "Password harus diisi";
         $valid = false;
@@ -69,13 +69,13 @@ if (isset($_POST['register'])) {
         $valid = false;
     }
 
-    // validasi confirm password
+    
     if ($confirm != $password) {
         $confirmError = "Confirm password harus sama dengan password";
         $valid = false;
     }
 
-    // kalau semua benar, simpan ke database
+    
     if ($valid) {
         $hash = password_hash($password, PASSWORD_DEFAULT);
         mysqli_query($conn, "INSERT INTO users (userName, userEmail, userPassword, userRole) VALUES ('$usernameSql', '$emailSql', '$hash', 'member')");
