@@ -118,3 +118,56 @@
 .kembali:hover {
     color: var(--pink-tua);
 }
+
+#detail-info .about {
+    align-self: flex-start;
+    color: var(--pink-tua);
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid var(--pink);
+}
+
+#detail-info .about:hover {
+    color: var(--pink-terang);
+}
+
+#detail-info #btn-musik {
+    align-self: flex-start;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    color: var(--pink-tua);
+    border: 2px solid var(--pink-tua);
+    border-radius: 50%;
+}
+
+#detail-info #btn-musik:hover {
+    background-color: var(--pink-pucat);
+    color: var(--pink-tua);
+}
+
+#btn-musik svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+#btn-musik .garis {
+    display: none;
+}
+
+#btn-musik.mati .garis {
+    display: block;
+}
+
+#btn-musik.mati .gelombang {
+    display: none;
+}

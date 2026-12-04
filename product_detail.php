@@ -22,6 +22,24 @@ $query = "SELECT products.*, brands.brandName
 $result = mysqli_query($conn, $query);
 $produk = mysqli_fetch_assoc($result);
 
+$karakter = array(
+    11 => array("Son Goku", "https://dragonball.fandom.com/wiki/Goku"),
+    12 => array("Frieza", "https://dragonball.fandom.com/wiki/Frieza"),
+    13 => array("Emilia", "https://rezero.fandom.com/wiki/Emilia"),
+    14 => array("Vivian", "https://zenless-zone-zero.fandom.com/wiki/Vivian_Banshee")
+);
+
+$tema = null;
+if ($produk && isset($karakter[$id])) {
+    $tema = $karakter[$id];
+}
+
+$fileMusik = "asset/music/product" . $id . ".mp3";
+$adaMusik = false;
+if ($tema != null && file_exists($fileMusik)) {
+    $adaMusik = true;
+}
+
 $quantity = "1";
 $quantityError = "";
 $sukses = "";
@@ -107,6 +125,25 @@ if ($produk && $_SERVER['REQUEST_METHOD'] == "POST") {
                         <p class="deskripsi">Tidak ada deskripsi.</p>
                     <?php } ?>
 
+                    <?php if ($tema != null) { ?>
+                        <a class="about" href="<?php echo $tema[1]; ?>" target="_blank" rel="noopener">About <?php echo $tema[0]; ?></a>
+                    <?php } ?>
+
+                    <?php if ($adaMusik) { ?>
+                        <audio id="musik" data-id="<?php echo $id; ?>" src="<?php echo $fileMusik; ?>" autoplay loop></audio>
+                        <button type="button" id="btn-musik" title="Musik" aria-label="Musik">
+                            <svg viewBox="0 0 24 24">
+                                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                <g class="gelombang">
+                                    <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                                </g>
+                                <line class="garis" x1="16" y1="9" x2="22" y2="15"></line>
+                                <line class="garis" x1="22" y1="9" x2="16" y2="15"></line>
+                            </svg>
+                        </button>
+                    <?php } ?>
+
                     <form method="POST" action="product_detail.php?id=<?php echo $id; ?>">
                         <label for="quantity">Quantity</label>
                         <input type="number" name="quantity" id="quantity" value="<?php echo htmlspecialchars($quantity); ?>">
@@ -127,5 +164,9 @@ if ($produk && $_SERVER['REQUEST_METHOD'] == "POST") {
     </section>
 
     <?php include "footer.php"; ?>
+
+    <?php if ($adaMusik) { ?>
+        <script src="product_detail.js"></script>
+    <?php } ?>
 </body>
 </html>
