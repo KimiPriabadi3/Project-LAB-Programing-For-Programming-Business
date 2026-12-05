@@ -15,7 +15,7 @@ $banner = array(
     array("banner2.jpg", "catalog.php?brand=9"),
     array("banner3.jpg", "catalog.php?brand=8"),
     array("banner4.jpg", "catalog.php?brand=1"),
-    array("banner5.jpg", "catalog.php?brand=2")
+    array("banner5.jpg", "catalog.php?brand=7")
 );
 ?>
 <!DOCTYPE html>
