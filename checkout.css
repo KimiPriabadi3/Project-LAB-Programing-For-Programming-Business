@@ -1,0 +1,134 @@
+#checkout-section {
+    padding: 30px 40px;
+}
+
+#checkout-section h1 {
+    margin-bottom: 20px;
+}
+
+#checkout-layout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+#shipping-box {
+    flex: 1;
+    min-width: 320px;
+    padding: 24px;
+    background-color: white;
+    border: 2px solid var(--biru-garis);
+    border-radius: 8px;
+}
+
+#shipping-box h2,
+#summary h2 {
+    margin-bottom: 16px;
+}
+
+#shipping-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#shipping-box textarea {
+    width: 100%;
+    min-height: 130px;
+    padding: 12px;
+    border: 1px solid var(--biru-garis);
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+    resize: vertical;
+}
+
+#shipping-box textarea:focus {
+    outline: none;
+    border-color: var(--pink);
+}
+
+#shipping-box .error-msg {
+    margin-top: 6px;
+}
+
+.btn-order {
+    margin-top: 18px;
+    height: 42px;
+    padding: 0 28px;
+    background-color: var(--pink-tua);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-order:hover {
+    background-color: var(--pink-terang);
+    color: var(--hitam);
+}
+
+#summary {
+    width: 340px;
+    padding: 24px;
+    background-color: white;
+    border: 2px solid var(--biru-garis);
+    border-radius: 8px;
+}
+
+#summary .item {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--biru-es);
+}
+
+#summary .brand {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--abu);
+}
+
+#summary .nama {
+    font-weight: bold;
+}
+
+#summary .qty {
+    font-size: 13px;
+    color: var(--abu);
+}
+
+#summary .harga {
+    white-space: nowrap;
+}
+
+.baris-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+#total {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--pink-tua);
+}
+
+.kembali {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--abu);
+    text-decoration: none;
+}
+
+.kembali:hover {
+    color: var(--pink-tua);
+}

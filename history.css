@@ -1,0 +1,130 @@
+#history-section {
+    padding: 30px 40px;
+}
+
+#history-section h1 {
+    margin-bottom: 20px;
+}
+
+.transaksi {
+    margin-bottom: 24px;
+    padding: 22px;
+    background-color: white;
+    border: 2px solid var(--biru-garis);
+    border-radius: 8px;
+}
+
+.transaksi-atas {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+    border-bottom: 2px solid var(--biru-es);
+}
+
+.transaksi .id {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.transaksi .tanggal {
+    color: var(--abu);
+}
+
+.transaksi .alamat {
+    margin-bottom: 14px;
+    line-height: 1.5;
+}
+
+.transaksi .alamat span {
+    display: block;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--abu);
+}
+
+.daftar-item .item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 0;
+    border-top: 1px solid var(--biru-es);
+}
+
+.daftar-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.daftar-item .detail {
+    flex: 1;
+}
+
+.daftar-item .brand {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--abu);
+}
+
+.daftar-item .nama {
+    font-weight: bold;
+}
+
+.daftar-item .qty {
+    font-size: 13px;
+    color: var(--abu);
+}
+
+.daftar-item .subtotal {
+    font-weight: bold;
+}
+
+.transaksi .total {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 2px solid var(--biru-es);
+    text-align: right;
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--pink-tua);
+}
+
+.transaksi .total span {
+    margin-right: 14px;
+    font-size: 14px;
+    font-weight: normal;
+    color: var(--hitam);
+}
+
+#history-kosong {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: white;
+    border: 2px solid var(--biru-garis);
+    border-radius: 8px;
+}
+
+#history-kosong p {
+    margin-bottom: 18px;
+    color: var(--abu);
+}
+
+#history-kosong .tombol {
+    display: inline-block;
+    padding: 10px 24px;
+    background-color: var(--pink-tua);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+#history-kosong .tombol:hover {
+    background-color: var(--pink-terang);
+    color: var(--hitam);
+}
