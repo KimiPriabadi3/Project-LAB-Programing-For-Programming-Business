@@ -84,8 +84,8 @@ INSERT INTO products (productID, brandID, productName, productDescription, produ
 (8, 4, 'My Way EDP 50ml', 'Aroma floral putih dengan vanila, lembut dan hangat', 1750000, 12, 'product8.jpg'),
 (9, 5, 'Eros EDT 100ml', 'Aroma mint dan apel hijau dengan vanila, kuat dan segar', 1250000, 25, 'product9.jpg'),
 (10, 6, 'CK One EDT 100ml', 'Aroma unisex yang segar dengan jeruk dan teh hijau', 650000, 30, 'product10.jpg'),
-(11, 7, 'Son Goku Perfume', 'Aroma woody yang kuat dan segar, dengan sentuhan cedar dan kayu Gaharu, Terinspirasi dari semangat bertarung Son Goku!', 450000, 20, 'product11.jpg'),
-(12, 7, 'Frieza Perfume', 'Sebuah aroma yang elegan, misterius, dan meninggalkan kesan dominan di setiap langkah Frieza, sentuhan manis amaretto yang memikat namun tajam', 450000, 20, 'product12.jpg'),
-(13, 8, 'Emilia Perfume', 'Aroma manis dan floral yang natural dan menenangkan hati, tiap langkah memberi kesan yang dingin dan memikat, seperti Emilia yang berjuang demi menjadi Ratu Lugunica', 450000, 20, 'product13.jpg'),
+(11, 7, 'Son Goku Saiyan Spirit Perfume', 'Perpaduan aroma woody yang tegas dan segar dari cedar serta kayu gaharu. Terinspirasi dari semangat juang tanpa batas milik Son Goku yang hangat dan penuh energi.', 450000, 20, 'product11.jpg'),
+(12, 7, 'Frieza: Emperor of the Universe Perfume', 'Aroma elegan dan misterius yang meninggalkan jejak dominan di setiap langkah. Memadukan manisnya amaretto yang memikat dengan sentuhan rempah yang tajam layaknya sang kaisar semesta.', 450000, 20, 'product12.jpg'),
+(13, 8, '"The Silver Half-Elf" Emilia Perfume', 'Keharuman floral yang manis, lembut, dan menenangkan hati. Memberikan kesan sejuk yang memikat di setiap langkah, mencerminkan ketulusan Emilia dalam perjalanannya menuju takhta Lugunica.', 450000, 20, 'product13.jpg'),
 (14, 9, '"La Belle" Vivian Fancy Perfume', 'Terinspirasi dari keanggunan misterius Vivian Banshee dari faksi Mockingbird di Zenless Zone Zero. Memadukan ketenangan lavender dengan floral yang lembut dan hangat, mencerminkan sosok bangsawan yang tenang namun penuh teka-teki.', 550000, 20, 'product14.jpg');
 

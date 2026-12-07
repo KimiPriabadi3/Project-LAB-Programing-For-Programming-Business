@@ -17,6 +17,9 @@ L&W adalah platform ritel premium tempat pelanggan bisa menjelajahi, mencari, da
 
 **Kelas:** `LB80`
 
+## Repository GITHUB
+https://github.com/KimiPriabadi3/Project-LAB-Programing-For-Programming-Business
+
 ## Teknologi yang Digunakan
 
 - **Bahasa:** PHP 
