@@ -1,0 +1,59 @@
+#dashboard-section {
+    padding: 30px 40px;
+}
+
+#dashboard-section h1 {
+    margin-bottom: 8px;
+}
+
+#sapaan {
+    margin-bottom: 30px;
+    color: var(--abu);
+}
+
+#kartu-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.kartu {
+    flex: 1;
+    min-width: 240px;
+    padding: 30px;
+    text-align: center;
+    background-color: white;
+    border: 2px solid var(--biru-garis);
+    border-radius: 8px;
+}
+
+.kartu .label {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--abu);
+}
+
+.kartu .angka {
+    margin: 14px 0 22px;
+    font-family: Georgia, serif;
+    font-size: 56px;
+    font-weight: bold;
+    color: var(--pink-tua);
+}
+
+.kartu .tombol {
+    display: inline-block;
+    padding: 10px 24px;
+    background-color: var(--pink-tua);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.kartu .tombol:hover {
+    background-color: var(--pink-terang);
+    color: var(--hitam);
+}
