@@ -1,0 +1,113 @@
+#form-section {
+    display: flex;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+.form-box-produk {
+    width: 100%;
+    max-width: 560px;
+    padding: 30px;
+    background-color: white;
+    border: 2px solid var(--biru-garis);
+    border-radius: 8px;
+}
+
+.form-box-produk h1 {
+    margin-bottom: 10px;
+}
+
+.form-box-produk label {
+    display: block;
+    margin: 16px 0 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-box-produk input[type="text"],
+.form-box-produk select,
+.form-box-produk textarea {
+    width: 100%;
+    padding: 0 12px;
+    border: 1px solid var(--biru-garis);
+    border-radius: 5px;
+    background-color: white;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.form-box-produk input[type="text"],
+.form-box-produk select {
+    height: 38px;
+}
+
+.form-box-produk textarea {
+    min-height: 90px;
+    padding: 10px 12px;
+    resize: vertical;
+}
+
+.form-box-produk input[type="text"]:focus,
+.form-box-produk select:focus,
+.form-box-produk textarea:focus {
+    outline: none;
+    border-color: var(--pink);
+}
+
+.form-box-produk input[type="file"] {
+    font-size: 14px;
+}
+
+.form-box-produk .error-msg {
+    margin-top: 6px;
+}
+
+.gambar-lama {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: var(--abu);
+}
+
+.gambar-lama img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    border: 1px solid var(--biru-es);
+    border-radius: 5px;
+}
+
+.tombol-baris {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 26px;
+}
+
+.tombol-baris button {
+    height: 42px;
+    padding: 0 36px;
+    background-color: var(--pink-tua);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.tombol-baris button:hover {
+    background-color: var(--pink-terang);
+    color: var(--hitam);
+}
+
+.tombol-baris .batal {
+    color: var(--abu);
+    text-decoration: none;
+}
+
+.tombol-baris .batal:hover {
+    color: var(--pink-tua);
+}
